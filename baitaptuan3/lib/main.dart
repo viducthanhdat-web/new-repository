@@ -394,6 +394,7 @@ class ImagesScreen extends StatelessWidget {
   const ImagesScreen({super.key});
 
   @override
+
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
@@ -457,7 +458,7 @@ class ImagesScreen extends StatelessWidget {
 
             const SizedBox(height: 32),
 
-            // --- 2. KHUNG ẢNH TRONG MÁY (IN APP / ASSET) ---
+
             Column(
               children: [
                 AspectRatio(
@@ -703,6 +704,7 @@ class ColumnLayoutScreen extends StatelessWidget {
           icon: const Icon(Icons.chevron_left, color: Color(0xFF2196F3)),
           onPressed: () => Navigator.pop(context),
         ),
+
         title: const Text(
           'Colum Layout',
           style: TextStyle(

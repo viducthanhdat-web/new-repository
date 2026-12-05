@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/baidautuan2/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/baidautuan2/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/baidautuan2/build" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2/build" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2_1/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2_1/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2_1/build" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2_2/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2_2/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan2_2/build" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan3/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan3/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/baitaptuan3/build" />
+      <excludeFolder url="file://$MODULE_DIR$/baithuchanhtuan3/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/baithuchanhtuan3/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/baithuchanhtuan3/build" />
+      <excludeFolder url="file://$MODULE_DIR$/flutter_project/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/flutter_project/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/flutter_project/build" />
+      <excludeFolder url="file://$MODULE_DIR$/sổ-chi-tiêu-&amp;-quỹ-tiết-kiệm-thông-minh/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/sổ-chi-tiêu-&amp;-quỹ-tiết-kiệm-thông-minh/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/sổ-chi-tiêu-&amp;-quỹ-tiết-kiệm-thông-minh/build" />
+      <excludeFolder url="file://$MODULE_DIR$/sổ-chi-tiêu-&amp;-quỹ-tiết-kiệm-thông-minh/flutter_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/sổ-chi-tiêu-&amp;-quỹ-tiết-kiệm-thông-minh/flutter_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/sổ-chi-tiêu-&amp;-quỹ-tiết-kiệm-thông-minh/flutter_app/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

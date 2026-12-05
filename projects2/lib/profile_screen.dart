@@ -3,6 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'models/task_model.dart';
 import 'login_screen.dart';
 import 'services/task_service.dart';
+import 'widgets/task_form_sheet.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -24,17 +25,7 @@ class ProfileScreen extends StatelessWidget {
     final email = user?.email ?? 'Chưa liên kết email';
     final photoURL = user?.photoURL;
     final userId = user?.uid ?? '';
-
-    String initials = "GU";
-    final trimmedName = displayName.trim();
-    if (trimmedName.isNotEmpty && trimmedName != 'Người dùng Ẩn danh') {
-      List<String> parts = trimmedName.split(RegExp(r'\s+')).where((p) => p.isNotEmpty).toList();
-      if (parts.length > 1) {
-        initials = "${parts.first[0]}${parts.last[0]}".toUpperCase();
-      } else if (parts.isNotEmpty) {
-        initials = parts.first[0].toUpperCase();
-      }
-    }
+    final initials = getUserInitials(displayName, fallback: 'GU');
 
     return Scaffold(
       backgroundColor: Colors.white,

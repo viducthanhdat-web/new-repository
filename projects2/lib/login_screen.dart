@@ -71,16 +71,17 @@ class _LoginScreenState extends State<LoginScreen> {
     try {
       await FirebaseAuth.instance.signInAnonymously();
       await AppFirebaseService.instance.logLoginSuccess('anonymous');
-      if (!mounted) return;
-      _showMessage('Đăng nhập dùng thử thành công!', false);
-      Navigator.pushReplacement(
-        context,
-        MaterialPageRoute(builder: (context) => const HomeScreen()),
-      );
     } catch (e) {
-      _showMessage('Lỗi đăng nhập ẩn danh: ${e.toString()}', true);
+      // Nếu Firebase Console chưa bật Anonymous Auth, vẫn cho phép vào chế độ Dùng thử
+      debugPrint('Chế độ dùng thử offline/guest: $e');
     } finally {
-      if (mounted) setState(() => _isLoading = false);
+      if (mounted) {
+        setState(() => _isLoading = false);
+        Navigator.pushReplacement(
+          context,
+          MaterialPageRoute(builder: (context) => const HomeScreen()),
+        );
+      }
     }
   }
 
